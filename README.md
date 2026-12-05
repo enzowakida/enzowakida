@@ -20,6 +20,8 @@
 
 </div>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=enzowakida&theme=0)](https://git-wrapped.com/profiles/enzowakida)
+
 ##
 
 <div style="text-align: center;" align="center">
