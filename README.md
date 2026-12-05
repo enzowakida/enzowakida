@@ -33,4 +33,4 @@
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=enzowakida&layout=compact&theme=dark" style="height: 160px;" />
   </div>
 
-![snake animation](https://github.com/<seu user name>/<seu user name>/blob/output/github-contribution-grid-snake2.svg)
+![snake animation](https://github.com/<enzowakida>/<enzowakida>/blob/output/github-contribution-grid-snake2.svg)
