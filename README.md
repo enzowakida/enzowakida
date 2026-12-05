@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=45&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Welcome+to+My+Profile!+%F0%9F%A4%A7+"alt=Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=40&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Welcome+to+My+Profile!+%F0%9F%A4%A7+"alt=Typing SVG">
   </a>
 </div> 
 
