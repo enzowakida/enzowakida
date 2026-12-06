@@ -20,7 +20,7 @@
 
 </div>
 
-[![@enzowakida's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=enzowakida&theme=1)](https://git-wrapped.com/2026/enzowakida)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=enzowakida&theme=1)](https://git-wrapped.com/profiles/enzowakida?theme=1)
 
 ##
 
